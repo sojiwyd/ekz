@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f6f8f2;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header { 
+    background:#2c5f2d;
+    padding:10px 14px;
+    display:flex; 
+    align-items:center;
+}
+
+
+.site-logo { 
+    height:64px; 
+    max-width:260px;
+    width:auto;
+    border-radius:6px;
+}
+
+.site-title { 
+    color:#fff; 
+    font-weight:700; 
+    font-size:1.15rem; 
+    letter-spacing:0.02em;
+    margin-left:8px;
+}
+
+.site-nav { 
+    margin-left:auto;
+    display:flex; 
+    align-items:center; 
+    gap:10px; 
+}
+
+.site-nav a, footer a, .footer-link { 
+    color:#fff; 
+    text-decoration:none; 
+    font-weight:600; 
+    padding:6px 10px;
+    border-radius:6px;
+}
+
+.site-nav a:hover, footer a:hover, .footer-link:hover { 
+    background: rgba(255,255,255); 
+    color: #000;
+}
+
+.box {
+    padding:20px;
+}
+
+.text {
+    width: 500px;
+    margin: auto;
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+footer {
+    background: #2c5f2d;
+    color: #fff;
+    display: flex;
+    padding: 0px 30px 0 30px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-inner {
+    max-width:1100px;
+    margin:0 auto;
+}
+
+.big { 
+    width: 100%;
+    max-width: 96%;
+    margin: 28px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.btn {
+    margin: auto;
+}
+
+h1 { 
+    text-align:center; 
+    color:#214b20; 
+    font-size:1.5rem; 
+    margin:6px 0 14px; 
+}
+
+form { 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+    margin: auto;
+    background: #ffffff;
+}
+
+input, select, button { 
+    padding:10px; 
+    font-size:14px;
+    border:1px solid #e0e6dd; 
+    border-radius:6px; 
+}
+
+button { 
+    background:#2c5f2d; 
+    color:#fff; 
+    border:none; 
+    cursor:pointer; 
+    padding:11px; 
+}
+
+a { 
+    color:#2c5f2d; 
+    text-decoration:none; 
+}
+
+.card { 
+    background:#fff; 
+    padding:14px; 
+    margin:12px; 
+    border-radius:8px;
+}
